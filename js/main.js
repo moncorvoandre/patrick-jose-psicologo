@@ -7,14 +7,14 @@
    --------------------------------------------------------- */
 const CONFIG = {
   // WhatsApp profissional: só números, com DDI 55 + DDD. Ex.: '5521912345678'
-  whatsapp: '5500000000000',
+  whatsapp: '5521966803210',
 
   // E-mail profissional que recebe o formulário de contato (via FormSubmit)
-  email: 'patrick@example.com',
+  email: 'psi.albuquerquepj@gmail.com',
 
   // Redes sociais
-  instagram: 'https://www.instagram.com/SEU_USUARIO/',
-  linkedin: 'https://www.linkedin.com/in/SEU_USUARIO/',
+  instagram: 'https://www.instagram.com/psi.albuquerquepj/',
+  linkedin: 'https://www.linkedin.com/in/patrick-jos%C3%A9-rebelo-albuquerque-100109454/',
 
   // LinkedIn do desenvolvedor (rodapé: "developed by Andre Moncorvo")
   devLinkedin: 'https://www.linkedin.com/in/SEU_USUARIO/',

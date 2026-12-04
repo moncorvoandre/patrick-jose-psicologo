@@ -8,7 +8,7 @@ patrick-jose-psicologo/
 ├── css/style.css       → visual, temas claro/escuro, animações e responsivo
 ├── js/main.js          → interações + CONFIGURAÇÃO (WhatsApp, e-mail, redes)
 ├── assets/favicon.svg  → ícone da aba
-└── assets/img/         → coloque aqui a foto: patrick.jpg
+└── assets/img/         → foto do Patrick (patrick.webp + patrick.png)
 ```
 
 ## 1. Antes de publicar (obrigatório)
@@ -27,8 +27,9 @@ Todos os botões, links e o rodapé leem esses valores automaticamente.
 
 ## 2. Foto do "Sobre mim"
 
-Salve a foto como `assets/img/patrick.jpg` (formato retrato, de preferência 1000×1250 px ou maior).
-Enquanto não houver foto, aparece o monograma "PJ".
+A foto fica em `assets/img/patrick.webp` (com `patrick.png` como reserva para navegadores antigos):
+retrato 1000×1250 px, **fundo transparente**, pessoa encostada na base. O gradiente do arco aparece por trás.
+Para trocar, substitua os dois arquivos mantendo o mesmo formato.
 
 ## 3. Formulário de contato → e-mail (FormSubmit)
 

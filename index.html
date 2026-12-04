@@ -286,10 +286,11 @@
         <div class="about__media" data-reveal="left">
           <div class="arch-outline" aria-hidden="true"></div>
           <div class="arch">
-            <!-- Enquanto não houver foto, aparece o monograma "PJ".
-                 Para usar a foto: salve-a como assets/img/patrick.jpg (formato retrato, ex.: 1000x1250 px). -->
-            <div class="arch__placeholder" aria-hidden="true"><span>PJ</span></div>
-            <img src="assets/img/patrick.jpg" alt="Foto de Patrick José, psicólogo clínico" width="1000" height="1250" loading="lazy" onerror="this.remove()">
+            <!-- Foto com fundo transparente (retrato 1000x1250); o gradiente do arco aparece por trás. -->
+            <picture>
+              <source srcset="assets/img/patrick.webp" type="image/webp">
+              <img class="arch__photo" src="assets/img/patrick.png" alt="Foto de Patrick José, psicólogo clínico" width="1000" height="1250" loading="lazy" decoding="async">
+            </picture>
           </div>
 
           <div class="about__badge glass" aria-hidden="true">
