@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrick José · Psicólogo Clínico | Terapia online (ACT) · CRP 05/80054</title>
+  <meta name="description" content="Psicoterapia online com Patrick José, psicólogo clínico (CRP 05/80054). Atendimento de jovens adultos a idosos para ansiedade, depressão, TDAH, TEA e estresse ocupacional, com base na Terapia de Compromisso e Aceitação (ACT).">
+  <meta name="author" content="Patrick José">
+  <meta name="theme-color" content="#F7F4EF">
+
+  <!-- Open Graph (compartilhamento em redes sociais) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Patrick José · Psicólogo Clínico">
+  <meta property="og:description" content="Psicoterapia online baseada na Terapia de Compromisso e Aceitação (ACT). Viva bem, de acordo com o que realmente importa para você.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Aplica o tema antes da renderização (evita "piscar" ao carregar) -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('pj-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+      } catch (e) { d.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Patrick José · Psicólogo Clínico",
+    "description": "Psicoterapia online para jovens adultos, adultos e idosos, com base na Terapia de Compromisso e Aceitação (ACT).",
+    "areaServed": "BR",
+    "knowsLanguage": "pt-BR",
+    "founder": { "@type": "Person", "name": "Patrick José", "jobTitle": "Psicólogo Clínico" }
+  }
+  </script>
+</head>
+
+<body>
+  <!-- ============ Ícones (sprite SVG) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="4.5"/><path d="M7.8 10.6v6M11.4 16.6v-6M11.4 13.4a2.6 2.6 0 0 1 5.2 0v3.2"/><circle cx="7.8" cy="7.6" r="1.05" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.6l2.83 5.73 6.33.92-4.58 4.46 1.08 6.3L12 17.04l-5.66 2.97 1.08-6.3L2.84 9.25l6.33-.92L12 2.6z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2.5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m15.8 8.2-2 5.6-5.6 2 2-5.6 5.6-2z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3.5l2.5-6 4 12 3-9 2 3h5"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H8.5a6 6 0 1 1 5.66-8h1.34a4 4 0 0 1 2 7.46"/><path d="M8 22v-1M12 22v-1M16 22v-1" /></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="13.5" rx="2.5"/><path d="M16 20.5V5.5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v15M2.5 13h19"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4.5h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4.5h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59l-.97 8.5A2.5 2.5 0 0 0 4.22 20c.78 0 1.5-.36 1.97-.97L8 17h8l1.81 2.03c.47.61 1.19.97 1.97.97a2.5 2.5 0 0 0 2.49-2.91l-.97-8.5A4 4 0 0 0 17.32 5z"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 9h1.5a3.5 3.5 0 0 1 0 7H17"/><path d="M3 9h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V9z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21.5s8-3.8 8-9.8V5.2L12 2.5 4 5.2v6.5c0 6 8 9.8 8 9.8z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="11" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+    <symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3.5h20M21 3.5v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-10M7.5 21l4.5-5.5 4.5 5.5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.5c.5 4.9 2.6 7.6 8.5 8.5v.2c-5.9.9-8 3.6-8.5 8.5h-.2c-.5-4.9-2.6-7.6-8.5-8.5V10c5.9-.9 8-3.6 8.5-8.5z" transform="translate(0 2)"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.5v5.5M12 16.5h.01"/></symbol>
+  </svg>
+
+  <!-- ============ Preloader ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__mark">Ψ</span>
+      <span class="preloader__name">Patrick José</span>
+      <span class="preloader__bar"><span></span></span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ Header ============ -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Patrick José, psicólogo clínico — voltar ao início">
+        <span class="brand__mark" aria-hidden="true">Ψ</span>
+        <span class="brand__text">
+          <strong>Patrick José</strong>
+          <small>Psicólogo · CRP 05/80054</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#abordagem">Abordagem</a></li>
+          <li><a href="#atuacao">Atuação</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li class="nav__indicator" aria-hidden="true"></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ativar modo escuro">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <mask id="moon-mask">
+              <rect width="24" height="24" fill="#fff"/>
+              <circle class="theme-toggle__bite" cx="18" cy="6.5" r="7" fill="#000"/>
+            </mask>
+            <circle class="theme-toggle__core" cx="12" cy="12" r="5" fill="currentColor" mask="url(#moon-mask)"/>
+            <g class="theme-toggle__rays" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6M18 18l1.4 1.4M4.6 19.4 6 18M18 6l1.4-1.4"/>
+            </g>
+          </svg>
+        </button>
+        <a class="btn btn--primary btn--sm header__cta" data-link="whatsapp">
+          <svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>
+          Agendar
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Menu mobile ============ -->
+  <div class="mobile-menu" id="mobile-menu" inert>
+    <nav aria-label="Navegação mobile">
+      <ul class="mobile-menu__links">
+        <li><a href="#sobre"><span>01</span>Sobre mim</a></li>
+        <li><a href="#abordagem"><span>02</span>Abordagem</a></li>
+        <li><a href="#atuacao"><span>03</span>Atuação</a></li>
+        <li><a href="#avaliacoes"><span>04</span>Avaliações</a></li>
+        <li><a href="#contato"><span>05</span>Contato</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary btn--lg" data-link="whatsapp">
+        <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        Agendar uma conversa
+      </a>
+      <div class="socials">
+        <a data-link="instagram" aria-label="Instagram"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+        <a data-link="linkedin" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a data-link="email" aria-label="E-mail"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="hero__dots"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="pill hero__pill hero-anim">
+            <span class="pill__dot" aria-hidden="true"></span>
+            Psicoterapia online · CRP 05/80054
+          </p>
+
+          <h1 class="hero__title">
+            <span class="line"><span>Viva bem,</span></span>
+            <span class="line"><span>de acordo com o que</span></span>
+            <span class="line"><span><em class="underline">realmente importa.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14C60 5 130 3 297 9"/></svg></em></span></span>
+          </h1>
+
+          <p class="hero__lead hero-anim">
+            Sou Patrick José, psicólogo clínico. Atendo online, de jovens adultos a idosos, com base na
+            <strong>Terapia de Compromisso e Aceitação (ACT)</strong> — um espaço seguro para cuidar da ansiedade,
+            da depressão, do TDAH, do TEA e do estresse no trabalho.
+          </p>
+
+          <div class="hero__actions hero-anim">
+            <a class="btn btn--primary btn--lg magnetic" data-link="whatsapp">
+              <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Agendar primeira conversa
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#sobre">
+              Conheça meu trabalho
+              <svg class="i i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero__meta hero-anim">
+            <li><strong>4 anos</strong><span>de experiência clínica</span></li>
+            <li><strong>100%</strong><span>online, de onde você estiver</span></li>
+            <li><strong>ACT</strong><span>abordagem baseada em evidências</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" role="group" aria-label="Exercício de respiração guiada">
+          <div class="orb" data-depth="14">
+            <div class="orb__halo"></div>
+            <div class="orb__glass"></div>
+            <svg class="orb__text" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="orbPath" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs>
+              <text><textPath href="#orbPath" textLength="532" lengthAdjust="spacing">respire • desacelere • esteja presente • respire • desacelere • esteja presente •</textPath></text>
+            </svg>
+
+            <div class="breath" data-breath>
+              <span class="breath__ring" style="--k:1"></span>
+              <span class="breath__ring" style="--k:.84"></span>
+              <span class="breath__ring" style="--k:.68"></span>
+              <span class="breath__core"></span>
+              <span class="breath__label" aria-hidden="true">
+                <span class="breath__text">Respire</span>
+                <span class="breath__count">comigo</span>
+              </span>
+            </div>
+          </div>
+
+          <button class="breath__toggle" type="button" data-breath-toggle aria-pressed="false">
+            <svg class="i" aria-hidden="true"><use href="#i-play"/></svg>
+            <span>Iniciar respiração guiada</span>
+          </button>
+
+          <div class="float-card float-card--1" data-depth="30" aria-hidden="true">
+            <span class="float-card__icon"><svg class="i"><use href="#i-video"/></svg></span>
+            <span><strong>Atendimento online</strong><small>de onde você estiver</small></span>
+          </div>
+          <div class="float-card float-card--2" data-depth="-24" aria-hidden="true">
+            <span class="float-card__icon float-card__icon--sage"><svg class="i"><use href="#i-compass"/></svg></span>
+            <span><strong>Guiado por valores</strong><small>Terapia ACT</small></span>
+          </div>
+          <div class="float-card float-card--3" data-depth="18" aria-hidden="true">
+            <span class="float-card__icon float-card__icon--lav"><svg class="i"><use href="#i-users"/></svg></span>
+            <span><strong>Jovens adultos a idosos</strong><small>cada fase, um cuidado</small></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#sobre" class="scroll-cue" aria-label="Rolar para a seção Sobre mim"><span></span></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Ansiedade</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Depressão</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>TDAH</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>TEA</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Estresse ocupacional</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Flexibilidade psicológica</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Viver com valores</span><svg class="i"><use href="#i-sparkle"/></svg>
+        </div>
+        <div class="marquee__group">
+          <span>Ansiedade</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Depressão</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>TDAH</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>TEA</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Estresse ocupacional</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Flexibilidade psicológica</span><svg class="i"><use href="#i-sparkle"/></svg>
+          <span>Viver com valores</span><svg class="i"><use href="#i-sparkle"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal="left">
+          <div class="arch-outline" aria-hidden="true"></div>
+          <div class="arch">
+            <!-- Enquanto não houver foto, aparece o monograma "PJ".
+                 Para usar a foto: salve-a como assets/img/patrick.jpg (formato retrato, ex.: 1000x1250 px). -->
+            <div class="arch__placeholder" aria-hidden="true"><span>PJ</span></div>
+            <img src="assets/img/patrick.jpg" alt="Foto de Patrick José, psicólogo clínico" width="1000" height="1250" loading="lazy" onerror="this.remove()">
+          </div>
+
+          <div class="about__badge glass" aria-hidden="true">
+            <span class="about__badge-icon"><svg class="i"><use href="#i-shield"/></svg></span>
+            <span><small>Registro profissional</small><strong>CRP 05/80054</strong></span>
+          </div>
+
+          <div class="badge-rotate" aria-hidden="true">
+            <svg viewBox="0 0 100 100">
+              <defs><path id="badgePath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+              <text><textPath href="#badgePath" textLength="230" lengthAdjust="spacing">Psicologia clínica • ACT • Online •</textPath></text>
+            </svg>
+            <span class="badge-rotate__mark">Ψ</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <span class="eyebrow" data-reveal>Sobre mim</span>
+          <h2 class="title" data-reveal>Olá, eu sou <em>Patrick José</em>.</h2>
+
+          <div class="about__text" data-reveal>
+            <p>
+              Sou psicólogo clínico <strong>(CRP 05/80054)</strong> e atendo online, de jovens adultos a idosos.
+              Há 4 anos acompanho pessoas que lidam com <strong>ansiedade, depressão, TDAH, TEA e estresse ocupacional</strong>,
+              a partir da <strong>Terapia de Compromisso e Aceitação (ACT)</strong>.
+            </p>
+          </div>
+
+          <blockquote class="quote" data-reveal>
+            <span class="quote__mark" aria-hidden="true">“</span>
+            <p>Não busco apenas o bem-estar dos meus pacientes: busco que possam <em>viver bem</em>, de acordo com o que realmente importa para eles.</p>
+          </blockquote>
+
+          <div class="about__text" data-reveal>
+            <p>
+              Também crio <strong>seminários sobre saúde no trabalho</strong> e gosto de discutir
+              <strong>psicologia e jogos</strong>.
+            </p>
+          </div>
+
+          <ul class="stats" data-stagger=".12">
+            <li class="stat" data-reveal>
+              <strong><span data-count="4">0</span><small>anos</small></strong>
+              <span>de experiência clínica</span>
+            </li>
+            <li class="stat" data-reveal>
+              <strong><span data-count="100">0</span><small>%</small></strong>
+              <span>atendimento online</span>
+            </li>
+            <li class="stat" data-reveal>
+              <strong><span data-count="5">0</span><small>áreas</small></strong>
+              <span>de atuação principais</span>
+            </li>
+          </ul>
+
+          <div class="hobbies" data-reveal>
+            <p class="hobbies__title">Fora daí, provavelmente estou…</p>
+            <ul class="hobbies__list">
+              <li class="hobby">
+                <span class="hobby__icon"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span>
+                lendo
+              </li>
+              <li class="hobby">
+                <span class="hobby__icon"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg></span>
+                jogando
+              </li>
+              <li class="hobby hobby--coffee">
+                <span class="hobby__icon">
+                  <span class="steam" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <svg class="i" aria-hidden="true"><use href="#i-coffee"/></svg>
+                </span>
+                tomando um café
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABORDAGEM (ACT) ============ -->
+    <section class="section section--alt act" id="abordagem">
+      <div class="container act__grid">
+        <div class="act__intro">
+          <span class="eyebrow" data-reveal>Minha abordagem</span>
+          <h2 class="title" data-reveal>Terapia de Compromisso e <em>Aceitação</em></h2>
+          <p class="lead" data-reveal>
+            A ACT é uma abordagem contemporânea e baseada em evidências. Em vez de travar uma luta constante contra
+            pensamentos e emoções difíceis, você aprende a abrir espaço para eles — e a investir sua energia
+            naquilo que dá sentido à sua vida.
+          </p>
+
+          <ul class="act__points" data-stagger=".12">
+            <li data-reveal>
+              <span class="act__point-icon"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span>
+              <div>
+                <h3>Menos luta, mais vida</h3>
+                <p>Aprender a se relacionar de outra forma com o que sente, sem se deixar paralisar.</p>
+              </div>
+            </li>
+            <li data-reveal>
+              <span class="act__point-icon act__point-icon--sage"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span>
+              <div>
+                <h3>Valores como bússola</h3>
+                <p>Clarear o que realmente importa e usar isso como guia nas escolhas do dia a dia.</p>
+              </div>
+            </li>
+            <li data-reveal>
+              <span class="act__point-icon act__point-icon--peach"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+              <div>
+                <h3>Passos concretos</h3>
+                <p>Pequenas ações, consistentes, em direção à vida que você quer construir.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="act__diagram" data-reveal="scale">
+          <div class="hexaflex" data-hexaflex>
+            <svg class="hexaflex__svg" viewBox="0 0 100 100" aria-hidden="true">
+              <polygon class="hexaflex__hex" points="50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="50" y2="12"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="82.9" y2="31"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="82.9" y2="69"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="50" y2="88"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="17.1" y2="69"/>
+              <line class="hexaflex__spoke" x1="50" y1="50" x2="17.1" y2="31"/>
+              <circle class="hexaflex__traveler" r="1.1">
+                <animateMotion dur="14s" repeatCount="indefinite" path="M50,12 L82.9,31 L82.9,69 L50,88 L17.1,69 L17.1,31 Z"/>
+              </circle>
+            </svg>
+
+            <button type="button" class="hexaflex__center" data-title="Flexibilidade psicológica" data-num="ACT"
+              data-text="É o coração da ACT: a capacidade de estar em contato com o momento presente e agir de acordo com os seus valores, mesmo diante de pensamentos e emoções difíceis.">
+              <span>Flexibilidade<br>psicológica</span>
+            </button>
+
+            <button type="button" class="hex-node" style="--x:50%;--y:12%" data-title="Momento presente"
+              data-text="Estar em contato com o aqui e agora, com curiosidade e abertura — em vez de viver no piloto automático, preso ao passado ou ao futuro.">Momento presente</button>
+            <button type="button" class="hex-node" style="--x:82.9%;--y:31%" data-title="Valores"
+              data-text="Identificar o que realmente importa para você: as qualidades e direções que dão sentido à sua vida.">Valores</button>
+            <button type="button" class="hex-node" style="--x:82.9%;--y:69%" data-title="Ação comprometida"
+              data-text="Dar passos concretos, pequenos e consistentes, na direção dos seus valores — mesmo quando o desconforto aparece.">Ação compro&shy;metida</button>
+            <button type="button" class="hex-node" style="--x:50%;--y:88%" data-title="Eu como contexto"
+              data-text="Perceber-se como o observador das próprias experiências: você é maior do que qualquer pensamento ou emoção que passa por você.">Eu como contexto</button>
+            <button type="button" class="hex-node" style="--x:17.1%;--y:69%" data-title="Desfusão cognitiva"
+              data-text="Ver pensamentos como pensamentos — e não como verdades absolutas ou ordens que precisam ser obedecidas.">Desfusão cognitiva</button>
+            <button type="button" class="hex-node" style="--x:17.1%;--y:31%" data-title="Aceitação"
+              data-text="Abrir espaço para emoções, pensamentos e sensações difíceis, em vez de gastar energia lutando contra eles.">Aceitação</button>
+          </div>
+
+          <div class="hexaflex__detail" aria-live="polite">
+            <div class="hexaflex__body">
+              <span class="hexaflex__num" data-hx-num>01</span>
+              <div>
+                <h3 data-hx-title>Momento presente</h3>
+                <p data-hx-text>Estar em contato com o aqui e agora, com curiosidade e abertura — em vez de viver no piloto automático, preso ao passado ou ao futuro.</p>
+              </div>
+            </div>
+            <p class="hexaflex__hint"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Toque nos processos para explorar o modelo da ACT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ATUAÇÃO ============ -->
+    <section class="section atuacao" id="atuacao">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-reveal>Como posso ajudar</span>
+            <h2 class="title" data-reveal>Áreas de <em>atuação</em></h2>
+          </div>
+          <div>
+            <p class="lead" data-reveal>
+              Cada pessoa chega com a sua própria história. Estas são as demandas com que trabalho com mais frequência —
+              sempre com escuta atenta, sem julgamentos e no seu ritmo.
+            </p>
+            <ul class="audience" data-reveal>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Jovens adultos</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Adultos</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Idosos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cards" data-stagger=".1">
+          <article class="card" data-reveal data-spotlight>
+            <span class="card__num">01</span>
+            <span class="card__icon" style="--tint:var(--p-blue)"><svg class="i" aria-hidden="true"><use href="#i-wave"/></svg></span>
+            <h3 class="card__title">Ansiedade</h3>
+            <p class="card__text">Quando a preocupação ocupa espaço demais. Trabalhamos para que você conviva com a incerteza sem deixar que ela decida por você.</p>
+          </article>
+          <article class="card" data-reveal data-spotlight>
+            <span class="card__num">02</span>
+            <span class="card__icon" style="--tint:var(--p-lav)"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span>
+            <h3 class="card__title">Depressão</h3>
+            <p class="card__text">Para os dias em que tudo pesa. Um espaço acolhedor para se reconectar, passo a passo, com aquilo que dá sentido à vida.</p>
+          </article>
+          <article class="card" data-reveal data-spotlight>
+            <span class="card__num">03</span>
+            <span class="card__icon" style="--tint:var(--p-peach)"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>
+            <h3 class="card__title">TDAH</h3>
+            <p class="card__text">Compreender o seu funcionamento e construir estratégias de organização, foco e autocompaixão para o dia a dia.</p>
+          </article>
+          <article class="card" data-reveal data-spotlight>
+            <span class="card__num">04</span>
+            <span class="card__icon" style="--tint:var(--p-sage)"><svg class="i" aria-hidden="true"><use href="#i-infinity"/></svg></span>
+            <h3 class="card__title">TEA</h3>
+            <p class="card__text">Acolhimento e acompanhamento de pessoas autistas, respeitando a sua forma singular de perceber e estar no mundo.</p>
+          </article>
+          <article class="card" data-reveal data-spotlight>
+            <span class="card__num">05</span>
+            <span class="card__icon" style="--tint:var(--p-sand)"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+            <h3 class="card__title">Estresse ocupacional</h3>
+            <p class="card__text">Pressão, sobrecarga e esgotamento: repensar a sua relação com o trabalho a partir daquilo que você valoriza.</p>
+          </article>
+          <article class="card card--cta" data-reveal data-spotlight>
+            <span class="card__icon card__icon--light"><svg class="i" aria-hidden="true"><use href="#i-message"/></svg></span>
+            <h3 class="card__title">Não encontrou a sua demanda?</h3>
+            <p class="card__text">Cada história é única. Me conte o que está vivendo e vemos juntos como posso ajudar.</p>
+            <a class="btn btn--light" data-link="whatsapp" data-msg="Olá, Patrick! Vim pelo seu site e gostaria de conversar sobre o que estou vivendo.">
+              Vamos conversar
+              <svg class="i i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="section section--alt process" id="como-funciona">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow" data-reveal>Como funciona</span>
+          <h2 class="title" data-reveal>Do primeiro contato à <em>primeira sessão</em></h2>
+          <p class="lead" data-reveal>Um caminho simples, pensado para que você se sinta à vontade desde o início.</p>
+        </div>
+
+        <ol class="steps" data-steps>
+          <li class="steps__line" aria-hidden="true"><span></span></li>
+          <li class="step" data-reveal>
+            <span class="step__dot">1</span>
+            <h3>Primeiro contato</h3>
+            <p>Você me chama pelo WhatsApp ou preenche o formulário de contato.</p>
+          </li>
+          <li class="step" data-reveal style="--delay:.1s">
+            <span class="step__dot">2</span>
+            <h3>Conversa inicial</h3>
+            <p>Entendemos juntos a sua demanda e esclareço as dúvidas sobre o processo.</p>
+          </li>
+          <li class="step" data-reveal style="--delay:.2s">
+            <span class="step__dot">3</span>
+            <h3>Sessões online</h3>
+            <p>Encontros por videochamada, em ambiente seguro e sigiloso, de onde você estiver.</p>
+          </li>
+          <li class="step" data-reveal style="--delay:.3s">
+            <span class="step__dot">4</span>
+            <h3>Vida com sentido</h3>
+            <p>Construímos passos concretos em direção ao que realmente importa para você.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SEMINÁRIOS ============ -->
+    <section class="section seminars" id="seminarios">
+      <div class="container">
+        <div class="band" data-reveal="scale">
+          <div class="band__rings" aria-hidden="true"></div>
+          <div class="band__content">
+            <span class="eyebrow">Para empresas</span>
+            <h2 class="title">Saúde mental também é <em>pauta da empresa</em>.</h2>
+            <p>
+              Crio e conduzo seminários sobre saúde no trabalho, com linguagem acessível e base científica, para
+              equipes que querem cuidar de quem faz a empresa acontecer.
+            </p>
+            <a class="btn btn--light btn--lg magnetic" data-link="whatsapp" data-msg="Olá, Patrick! Vim pelo seu site e gostaria de saber mais sobre os seus seminários sobre saúde no trabalho.">
+              <svg class="i" aria-hidden="true"><use href="#i-presentation"/></svg>
+              Quero levar um seminário
+            </a>
+          </div>
+          <ul class="band__list" data-stagger=".1">
+            <li data-reveal><span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Estresse ocupacional e esgotamento</li>
+            <li data-reveal><span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Saúde emocional das equipes</li>
+            <li data-reveal><span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Flexibilidade psicológica no trabalho</li>
+            <li data-reveal><span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Equilíbrio entre vida pessoal e profissional</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section section--alt reviews" id="avaliacoes">
+      <div class="container">
+        <div class="reviews__head">
+          <div>
+            <span class="eyebrow" data-reveal>Avaliações</span>
+            <h2 class="title" data-reveal>O que dizem sobre <em>o processo</em></h2>
+          </div>
+          <div class="rating-summary" data-reveal>
+            <span class="rating-summary__score" data-avg>5,0</span>
+            <span>
+              <span class="stars" aria-hidden="true">
+                <svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg>
+              </span>
+              <small>média de <span data-review-count>5</span> avaliações</small>
+            </span>
+          </div>
+        </div>
+
+        <div class="slider" data-slider data-reveal>
+          <!--
+            ⚠ DEPOIMENTOS DE EXEMPLO — substitua pelos reais, com autorização dos pacientes.
+            Para adicionar: copie um <article class="review"> e ajuste data-rating, texto e iniciais.
+            A média e o total no topo da seção são calculados automaticamente.
+          -->
+          <div class="slider__track" tabindex="0" aria-label="Depoimentos de pacientes">
+            <article class="review" data-rating="5">
+              <span class="stars" aria-label="5 de 5 estrelas"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+              <p class="review__text">O Patrick me ajudou a parar de brigar com a minha ansiedade e a voltar a fazer coisas que eu tinha deixado de lado. Me sinto ouvida de verdade.</p>
+              <footer class="review__author">
+                <span class="review__avatar" style="--tint:var(--p-blue)">L.M.</span>
+                <span><strong>L. M.</strong><small>Paciente · 29 anos</small></span>
+              </footer>
+            </article>
+            <article class="review" data-rating="5">
+              <span class="stars" aria-label="5 de 5 estrelas"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+              <p class="review__text">Descobri o TDAH já adulto, e as sessões me ajudaram a entender meu funcionamento sem culpa. Hoje consigo me organizar de um jeito que faz sentido pra mim.</p>
+              <footer class="review__author">
+                <span class="review__avatar" style="--tint:var(--p-peach)">R.A.</span>
+                <span><strong>R. A.</strong><small>Paciente · 34 anos</small></span>
+              </footer>
+            </article>
+            <article class="review" data-rating="5">
+              <span class="stars" aria-label="5 de 5 estrelas"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+              <p class="review__text">Eu estava esgotado com o trabalho. Mais do que técnicas, encontrei clareza sobre o que realmente importa e coragem para fazer mudanças.</p>
+              <footer class="review__author">
+                <span class="review__avatar" style="--tint:var(--p-sage)">F.C.</span>
+                <span><strong>F. C.</strong><small>Paciente · 41 anos</small></span>
+              </footer>
+            </article>
+            <article class="review" data-rating="5">
+              <span class="stars" aria-label="5 de 5 estrelas"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+              <p class="review__text">A terapia online funcionou muito melhor do que eu esperava. Ambiente acolhedor, sem julgamentos e com muito respeito pelo meu tempo.</p>
+              <footer class="review__author">
+                <span class="review__avatar" style="--tint:var(--p-lav)">M.S.</span>
+                <span><strong>M. S.</strong><small>Paciente · 25 anos</small></span>
+              </footer>
+            </article>
+            <article class="review" data-rating="5">
+              <span class="stars" aria-label="5 de 5 estrelas"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+              <p class="review__text">Achei que seria difícil fazer terapia pela internet na minha idade, mas foi simples e muito humano. Recomendo de coração.</p>
+              <footer class="review__author">
+                <span class="review__avatar" style="--tint:var(--p-sand)">J.P.</span>
+                <span><strong>J. P.</strong><small>Paciente · 67 anos</small></span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="slider__controls">
+            <div class="slider__dots" role="group" aria-label="Escolher depoimento"></div>
+            <div class="slider__arrows">
+              <button class="slider__btn" type="button" data-prev aria-label="Depoimento anterior"><svg class="i" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="slider__btn" type="button" data-next aria-label="Próximo depoimento"><svg class="i" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de avaliação (envia para o WhatsApp) -->
+        <div class="review-box" data-reveal>
+          <div class="review-box__intro">
+            <span class="review-box__icon"><svg class="i" aria-hidden="true"><use href="#i-message"/></svg></span>
+            <h3>Conte como foi a <em>sua experiência</em></h3>
+            <p>
+              Sua avaliação é enviada diretamente para o WhatsApp profissional do Patrick. Com a sua autorização,
+              ela poderá ser publicada aqui de forma anônima.
+            </p>
+          </div>
+
+          <form class="review-form" id="review-form" novalidate>
+            <fieldset class="star-input">
+              <legend>Sua nota</legend>
+              <div class="star-input__row">
+                <div class="star-input__stars">
+                  <input type="radio" id="star5" name="rating" value="5"><label for="star5" title="Excelente"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">5 estrelas</span></label>
+                  <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="Muito bom"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">4 estrelas</span></label>
+                  <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="Bom"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">3 estrelas</span></label>
+                  <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="Regular"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">2 estrelas</span></label>
+                  <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="Ruim"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">1 estrela</span></label>
+                </div>
+                <span class="star-input__label" data-star-label>Selecione uma nota</span>
+              </div>
+              <span class="field__error" data-error-for="rating"></span>
+            </fieldset>
+
+            <div class="field">
+              <input type="text" id="rv-name" name="rv-name" placeholder=" " autocomplete="name" maxlength="60">
+              <label for="rv-name">Nome ou iniciais (opcional)</label>
+            </div>
+
+            <div class="field">
+              <textarea id="rv-text" name="rv-text" placeholder=" " rows="4" maxlength="500" required></textarea>
+              <label for="rv-text">Como foi a sua experiência?</label>
+              <span class="field__counter"><span data-counter>0</span>/500</span>
+              <span class="field__error" data-error-for="rv-text"></span>
+            </div>
+
+            <label class="check">
+              <input type="checkbox" name="rv-consent" id="rv-consent">
+              <span class="check__box"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+              <span>Autorizo a publicação anônima desta avaliação no site.</span>
+            </label>
+
+            <button class="btn btn--primary btn--lg btn--block" type="submit">
+              <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Enviar avaliação pelo WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="duvidas">
+      <div class="container faq__grid">
+        <div class="faq__intro">
+          <span class="eyebrow" data-reveal>Dúvidas frequentes</span>
+          <h2 class="title" data-reveal>Antes de <em>começar</em></h2>
+          <p class="lead" data-reveal>Algumas respostas para as perguntas mais comuns. Se a sua não estiver aqui, é só me chamar.</p>
+          <a class="btn btn--ghost" data-link="whatsapp" data-msg="Olá, Patrick! Vim pelo seu site e tenho uma dúvida." data-reveal>
+            <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Tirar uma dúvida
+          </a>
+        </div>
+
+        <div class="faq__list" data-stagger=".08">
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-q1">Como funciona a terapia online?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-1" role="region" aria-labelledby="faq-q1" inert><div><p>As sessões acontecem por videochamada, em uma plataforma segura. Você só precisa de uma conexão estável, fones de ouvido e um lugar reservado onde se sinta à vontade para falar.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-q2">A terapia online funciona tão bem quanto a presencial?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-2" role="region" aria-labelledby="faq-q2" inert><div><p>Pesquisas indicam que, para muitas demandas, a psicoterapia online apresenta resultados comparáveis aos do atendimento presencial. Além disso, ela elimina deslocamentos e facilita manter a constância das sessões.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-q3">Preciso ter um diagnóstico para começar?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-3" role="region" aria-labelledby="faq-q3" inert><div><p>Não. Você pode buscar terapia por qualquer motivo — uma fase difícil, uma dúvida, o desejo de se conhecer melhor. Se houver necessidade, avaliamos juntos possíveis encaminhamentos.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-q4">O que acontece na primeira conversa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-4" role="region" aria-labelledby="faq-q4" inert><div><p>É um momento para nos conhecermos: você conta o que trouxe você até aqui, tira dúvidas sobre o processo e combinamos juntos os próximos passos.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-q5">O que eu falo nas sessões fica em sigilo?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-5" role="region" aria-labelledby="faq-q5" inert><div><p>Sim. O sigilo é um dever ético do psicólogo, previsto no Código de Ética Profissional do Psicólogo. O que é dito em sessão permanece entre nós.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-q6">Você realiza seminários para empresas?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__a" id="faq-6" role="region" aria-labelledby="faq-q6" inert><div><p>Sim. Desenvolvo seminários sobre saúde no trabalho e estresse ocupacional, adaptados à realidade de cada equipe. Entre em contato pelo WhatsApp para conversarmos.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section section--alt contact" id="contato">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <span class="eyebrow" data-reveal>Contato</span>
+          <h2 class="title" data-reveal>Vamos <em>conversar</em>?</h2>
+          <p class="lead" data-reveal>
+            Preencha o formulário e eu retorno pelo telefone informado. Se preferir, me chame diretamente
+            pelo WhatsApp ou pelas redes sociais.
+          </p>
+
+          <ul class="channels" data-stagger=".08">
+            <li data-reveal>
+              <a class="channel" data-link="whatsapp">
+                <span class="channel__icon channel__icon--wa"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+                <span><strong>WhatsApp profissional</strong><small>Agende ou tire dúvidas</small></span>
+                <svg class="i channel__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </li>
+            <li data-reveal>
+              <a class="channel" data-link="instagram">
+                <span class="channel__icon channel__icon--ig"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></span>
+                <span><strong>Instagram</strong><small>Conteúdos sobre saúde mental</small></span>
+                <svg class="i channel__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </li>
+            <li data-reveal>
+              <a class="channel" data-link="linkedin">
+                <span class="channel__icon channel__icon--in"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+                <span><strong>LinkedIn</strong><small>Trajetória e seminários</small></span>
+                <svg class="i channel__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </li>
+            <li data-reveal>
+              <a class="channel" data-link="email">
+                <span class="channel__icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <span><strong>E-mail</strong><small data-text="email">e-mail profissional</small></span>
+                <svg class="i channel__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card" data-reveal="right">
+          <div class="form-card__head">
+            <h3>Agende sua <em>primeira conversa</em></h3>
+            <p>Leva menos de um minuto. Campos com * são obrigatórios.</p>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <!-- Proteção anti-spam (campo invisível) -->
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-grid">
+              <div class="field full">
+                <input type="text" id="nome" name="nome" placeholder=" " autocomplete="name" required maxlength="100">
+                <label for="nome">Nome completo *</label>
+                <span class="field__error" data-error-for="nome"></span>
+              </div>
+
+              <div class="field">
+                <input type="text" id="cpf" name="cpf" placeholder=" " inputmode="numeric" autocomplete="off" required maxlength="14">
+                <label for="cpf">CPF *</label>
+                <span class="field__error" data-error-for="cpf"></span>
+              </div>
+
+              <div class="field">
+                <input type="tel" id="telefone" name="telefone" placeholder=" " inputmode="tel" autocomplete="tel-national" required maxlength="15">
+                <label for="telefone">Telefone para contato *</label>
+                <span class="field__error" data-error-for="telefone"></span>
+              </div>
+
+              <div class="field field--select full">
+                <select id="genero" name="genero" required>
+                  <option value="" disabled selected hidden></option>
+                  <option>Feminino</option>
+                  <option>Masculino</option>
+                  <option>Não binário</option>
+                  <option>Outro</option>
+                  <option>Prefiro não informar</option>
+                </select>
+                <label for="genero">Gênero *</label>
+                <span class="field__error" data-error-for="genero"></span>
+              </div>
+
+              <div class="full">
+                <label class="check">
+                  <input type="checkbox" name="consentimento" id="consentimento" required>
+                  <span class="check__box"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  <span>Concordo com o uso dos meus dados exclusivamente para retorno de contato, conforme a LGPD. *</span>
+                </label>
+                <span class="field__error" data-error-for="consentimento"></span>
+              </div>
+            </div>
+
+            <button class="btn btn--primary btn--lg btn--block magnetic" type="submit">
+              <span class="btn__label">Enviar mensagem</span>
+              <svg class="i i-arrow btn__label" aria-hidden="true"><use href="#i-arrow"/></svg>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="form-note"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> Seus dados são tratados com sigilo e usados apenas para o retorno do contato.</p>
+          </form>
+
+          <div class="form-success" aria-live="polite" hidden>
+            <svg class="form-success__check" viewBox="0 0 80 80" aria-hidden="true">
+              <circle cx="40" cy="40" r="36"/>
+              <path d="M25 41l10 10 20-22"/>
+            </svg>
+            <h3>Mensagem recebida!</h3>
+            <p>Obrigado pela confiança. Em breve entrarei em contato pelo telefone informado.</p>
+            <button class="btn btn--ghost" type="button" data-form-reset>Enviar outra mensagem</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta" data-reveal>
+        <h2>Dar o primeiro passo pode ser mais <em>leve</em> do que parece.</h2>
+        <a class="btn btn--light btn--lg magnetic" data-link="whatsapp">
+          <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Agendar uma conversa
+        </a>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#inicio" class="brand brand--footer" aria-label="Voltar ao início">
+            <span class="brand__mark" aria-hidden="true">Ψ</span>
+            <span class="brand__text"><strong>Patrick José</strong><small>Psicólogo clínico</small></span>
+          </a>
+          <p>Psicoterapia online baseada na Terapia de Compromisso e Aceitação (ACT), para viver bem de acordo com o que realmente importa.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Links do rodapé">
+          <h3>Navegue</h3>
+          <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#abordagem">Abordagem</a></li>
+            <li><a href="#atuacao">Áreas de atuação</a></li>
+            <li><a href="#seminarios">Seminários</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3>Contato</h3>
+          <ul>
+            <li><a data-link="whatsapp">WhatsApp profissional</a></li>
+            <li><a data-link="email" data-text="email">E-mail</a></li>
+            <li><span>Atendimento 100% online</span></li>
+          </ul>
+          <div class="socials socials--footer">
+            <a data-link="whatsapp" aria-label="WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            <a data-link="instagram" aria-label="Instagram"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+            <a data-link="linkedin" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer__crisis">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <span>Este site não oferece atendimento de urgência. Em situação de crise, ligue <strong>188</strong> (CVV, 24h e gratuito) ou <strong>192</strong> (SAMU).</span>
+      </p>
+
+      <div class="footer__watermark" aria-hidden="true">Patrick José</div>
+
+      <div class="footer__bottom">
+        <p class="footer__id"><strong>Patrick José</strong> · Psicólogo Clínico · CRP 05/80054 <span class="footer__copy">© <span data-year>2026</span></span></p>
+        <p class="footer__dev">developed by <a data-link="dev">Andre Moncorvo</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Elementos flutuantes ============ -->
+  <a class="fab" data-link="whatsapp" aria-label="Fale comigo pelo WhatsApp">
+    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="fab__tip">Fale comigo</span>
+  </a>
+
+  <button class="to-top" type="button" aria-label="Voltar ao topo">
+    <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle class="to-top__progress" cx="24" cy="24" r="22"/></svg>
+    <svg class="i" aria-hidden="true" style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg>
+  </button>
+
+  <div class="toast" role="status" aria-live="polite">
+    <span class="toast__icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+    <span class="toast__text"></span>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
