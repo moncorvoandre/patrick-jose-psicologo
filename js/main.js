@@ -17,7 +17,7 @@ const CONFIG = {
   linkedin: 'https://www.linkedin.com/in/patrick-jos%C3%A9-rebelo-albuquerque-100109454/',
 
   // LinkedIn do desenvolvedor (rodapé: "developed by Andre Moncorvo")
-  devLinkedin: 'https://www.linkedin.com/in/SEU_USUARIO/',
+  devLinkedin: 'https://www.linkedin.com/in/andremoncorvo/',
 
   // Mensagem padrão ao abrir o WhatsApp
   whatsappMessage: 'Olá, Patrick! Vim pelo seu site e gostaria de agendar uma conversa.'
